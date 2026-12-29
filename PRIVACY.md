@@ -2,16 +2,6 @@
 
 **Last updated:** 2026
 
-Hris Canson is a browser extension that interrupts you on websites you choose, so you can rethink impulse habits. Privacy is part of the product.
-
-## Summary
-
-- **No analytics.**
-- **No tracking.**
-- **No accounts** with us.
-- **No ads.**
-- **Everything stays in your browser.**
-
 ## What data is stored
 
 The extension stores only:
@@ -23,9 +13,7 @@ The extension stores only:
 
 Confessions typed in the overlay are **not saved**. They appear briefly on screen and are discarded.
 
-## What we do not collect
-
-We do not collect, transmit, or sell:
+## Not Collected
 
 - Browsing history
 - Confessions or free-text input
@@ -34,7 +22,6 @@ We do not collect, transmit, or sell:
 - Payment information
 - Analytics or telemetry
 
-There is **no backend server** for this extension. There is no Hris Canson account system.
 
 ## Browser sync
 
