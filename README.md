@@ -1,4 +1,3 @@
-# Hris Canson
 
 ### Take a seat and rethink your choices.
 
