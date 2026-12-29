@@ -6,7 +6,7 @@
 Once you open a website, Chris appears and gives you a chance to rethink your choices.
 
 
-![Demo](docs/assets/hris_canson_demo.gif)
+![Demo](docs/hris_canson_demo.gif)
 
 
 ---
